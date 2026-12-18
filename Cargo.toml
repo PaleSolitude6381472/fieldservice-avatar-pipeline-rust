@@ -1,0 +1,12 @@
+[package]
+name = "fieldservice-avatar-pipeline"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "avatar_pipeline"
+path = "src/lib.rs"
+
+[[bin]]
+name = "avatar-pipeline"
+path = "src/avatar_pipeline.rs"
